@@ -1,1 +1,1 @@
-Welcome to the opensw wiki!
+# WIKI 는 확정되었거나 토론이 필요 없는 정보를 저장하는 곳으로 사용하겠습니다.
