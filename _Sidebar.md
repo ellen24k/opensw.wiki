@@ -1,8 +1,8 @@
 # 링크
 - [웹서버-dev](https://opensw-dev.ellen24k.kro.kr)
-- [API서버-dev](https://opensw-api-dev.ellen24k.kro.kr)
+- [API서버-dev](https://opensw-api-dev.ellen24k.kro.kr/docs)
 - ~~[웹서버-release](https://opensw.ellen24k.kro.kr)~~
-- ~~[API서버-release](https://opensw-api.ellen24k.kro.kr)~~
+- ~~[API서버-release](https://opensw-api.ellen24k.kro.kr/docs)~~
 
 # 문서
 - UML
