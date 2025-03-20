@@ -12,5 +12,6 @@
 
 ### 아이디어는 [아이디어 Discussions](https://github.com/ellen24k/opensw/discussions/categories/ideas) 에 작성해주세요.
 
-### 각자 자신의 글을 아이디어 링크 게시판으로 옮겨주세요.
+### 각자 자신의 글을 아이디어 링크 게시판에 다시 작성해주세요.
+[기존글](https://github.com/ellen24k/opensw/issues/7) 에서 복사해서 자신의 아이디로 글을 새로 작성해주세요.
 
