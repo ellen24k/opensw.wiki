@@ -8,5 +8,4 @@
 
 ### 초기 작업이 아직 완료되지 않았습니다. 준비가 되면 알려드릴테니 그때부터 pull 하셔서 개발 하시면 됩니다.
 
-### 아이디어는 Issues/아이디어 정리에서 댓글로 추가해주세요. [아이디어 정리 링크](https://github.com/ellen24k/opensw/issues/7)
-
+### 아이디어는 [아이디어 Discussions 링크](https://github.com/ellen24k/opensw/discussions/categories/ideas) 에 작성해주세요.
