@@ -8,4 +8,9 @@
 
 ### 초기 작업이 아직 완료되지 않았습니다. 준비가 되면 알려드릴테니 그때부터 pull 하셔서 개발 하시면 됩니다.
 
+### Discussions 메뉴를 오픈했습니다.
+
 ### 아이디어는 [아이디어 Discussions 링크](https://github.com/ellen24k/opensw/discussions/categories/ideas) 에 작성해주세요.
+
+### 각자 자신의 글을 아이디어 링크 게시판으로 옮겨주세요.
+
