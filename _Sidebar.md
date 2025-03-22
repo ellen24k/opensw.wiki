@@ -6,7 +6,7 @@
 - [디자인-Figma](https://www.figma.com/design/YOkkdrup10le9fqANf8L6t/Untitled?node-id=0-1&t=5q968qMbwHOj6pFK-1)
 
 # 문서
-- UML
+- [UML](https://github.com/ellen24k/opensw/wiki/UML-%EB%AC%B8%EC%84%9C-%EB%AA%A8%EC%9D%8C)
 
 # 참고자료
 - 
