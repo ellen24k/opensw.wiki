@@ -8,6 +8,11 @@
 # 문서
 - [UML](https://github.com/ellen24k/opensw/wiki/UML-%EB%AC%B8%EC%84%9C-%EB%AA%A8%EC%9D%8C)
 
-# 참고자료
-- 
+# 참고 자료
+- REACT https://ko.react.dev/reference/react
+- KUBERNETES https://kubernetes.io/docs/home/
+- DOCKER https://docs.docker.com/manuals/
+- FASTAPI https://fastapi.tiangolo.com/ko/reference/
+- JENKINS https://www.jenkins.io/doc/
+
 
