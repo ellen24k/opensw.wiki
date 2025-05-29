@@ -4,7 +4,7 @@
 
 ***
 
-- [웹서버-prod](https://opensw.ellen24k.kro.kr) 현재 접근 불가능
+- [웹서버-prod](https://opensw.ellen24k.kro.kr) 팀원만 접근 가능
 - [API서버-prod](https://opensw-api.ellen24k.kro.kr/) 접근 불가능
 
 ***
