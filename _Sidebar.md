@@ -5,7 +5,7 @@
 ***
 
 - [웹서버-prod](https://opensw.ellen24k.kro.kr) 모두 접근 가능
-- [API서버-prod](https://opensw-api.ellen24k.kro.kr/) 
+- [API서버-prod](https://opensw-api.ellen24k.kro.kr/) 모두 접근 가능
 
 ***
 
